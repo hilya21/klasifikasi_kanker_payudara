@@ -6,8 +6,9 @@ Proyek tugas mata kuliah **Machine Learning** untuk mengklasifikasikan data kank
 Dataset diberikan oleh dosen pengampu mata kuliah dan tidak disertakan di repositori ini.
 
 ## Metode
-- Bahasa dan library: Python, **[Pandas, scikit-learn, dan lainnya]**
-- Tahapan: **[pembersihan data, pembagian data latih dan uji, pelatihan model, evaluasi]**
+- Bahasa dan library: Python, Pandas, scikit-learn
+- Model yang dibandingkan: SVM, k-NN, Random Forest, Naive Bayes, dan Decision Tree
+- Evaluasi: accuracy, F1-score, dan confusion matrix pada 114 data uji
 
 ## Hasil
 Dari percobaan yang membandingkan 5 model, SVM memberi hasil paling baik dengan accuracy 98,25% dan F1-Score kelas malignant 97,62%. Dari 114 data uji, SVM hanya salah menebak 2 data, yaitu 1 tumor ganas yang terbaca jinak dan 1 tumor jinak yang terbaca ganas.
